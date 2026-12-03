@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tino5511n.github.io/worktrack-privacy/sitemap.xml
