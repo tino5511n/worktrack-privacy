@@ -1,5 +1,5 @@
 # WorkTrack
 
-## [Website öffnen](https://tino5511n.github.io/worktrack-privacy/de/index.html)
+## [Website öffnen](https://worktrack-systems.de/de/index.html)
 
-## [Datenschutzerklärung öffnen](https://tino5511n.github.io/worktrack-privacy/#de)
+## [Datenschutzerklärung öffnen](https://worktrack-systems.de/#de)
